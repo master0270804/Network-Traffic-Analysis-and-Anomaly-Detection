@@ -1,0 +1,4 @@
+Source_IP,Destination_IP,Protocol,Packet_Length,Anomaly
+0,1,17,119,1
+2,0,17,98,-1
+1,2,17,167,1
